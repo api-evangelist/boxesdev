@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Boxes.dev is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://boxes.dev
+Boxes.dev provides cloud-based development environments that let coding agents run with their own virtual machines. Backed by Y Combinator, the platform integrates with popular AI services like Claude and Codex, offering a unified interface via Slack, Linear, and a web app. Users can start agents, manage code, and collaborate across desktop, mobile, and terminal surfaces, with secure sign‑in options and team features.
+
+**Areas:** Cloud · Development · AI · Collaboration · Y-Combinator
+
+## Boxes.dev on APIs.io
+
+Everything profiled for Boxes.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/boxesdev/](https://apis.io/providers/boxesdev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Boxes.dev API](https://apis.io/apis/boxesdev/boxesdev-api/) — Boxes.dev API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Boxes.dev API Rules](https://apis.io/rules/boxesdev/boxesdev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Boxes.dev Authentication](https://apis.io/security/boxesdev/boxesdev-authentication/)
+- [Boxes.dev Domain Security](https://apis.io/security/boxesdev/boxesdev-domain-security/)
+- [Boxes.dev Vulnerability Disclosure](https://apis.io/security/boxesdev/boxesdev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Boxes.dev Plans Pricing](https://apis.io/plans/boxesdev/boxesdev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://boxes.dev)
+- [Documentation](https://boxes.dev/guides)
+- [Getting started](https://boxes.dev/tailscale-admin-setup)
+- [Pricing](https://boxes.dev/help/plans-and-box-hours)
+- [Support](https://boxes.dev/help)
+- [Changelog](https://boxes.dev/changelog)
+- [Blog](https://boxes.dev/blog)
+- [Security](https://boxes.dev/security)
+- [Terms of service](https://boxes.dev/terms)
+- [Privacy policy](https://boxes.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 4.1** — minimal · rubric 0.35.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/boxesdev/](https://apis.io/providers/boxesdev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Boxes.dev: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/boxesdev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
